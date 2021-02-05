@@ -1,2 +1,2 @@
 Welcome to the Plant_addict wiki!
-http://www.plantuml.com/plantuml/png/SoWkIImgAStDuR9AAyrBBidCprF8pCiiSGQAMdDbfYbe1Bi61tlw-qMh9mE5r6CLKl9JY_FKInHIApABIpGLIZ9IyxYiaejI4qjI5HABYX8h5T1qM7CvfEQb0Aq00000
+Function initCart : http://www.plantuml.com/plantuml/png/SoWkIImgAStDuR9AAyrBBidCprF8pCiiSGQAMdDbfYbe1Bi61tlw-qMh9mE5r6CLKl9JY_FKInHIApABIpGLIZ9IyxYiaejI4qjI5HABYX8h5T1qM7CvfEQb0Aq00000
